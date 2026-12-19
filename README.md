@@ -8,7 +8,7 @@
 
 > 在学习通学生学习页自动识别真正的 WPS 在线文档，支持打开 WPS、下载原文件和复制链接。
 
-![学习通 WPS 在线文档助手运行效果](./docs/images/panel-overview.png)
+![学习通 WPS 在线文档助手运行效果](https://i.ibb.co/XxyyHT8Y/panel-overview.png)
 
 ## GitHub 地址
 
@@ -53,7 +53,7 @@ git clone https://github.com/fengmas/chaoxing-wps-documents.git
 
 ## 界面说明
 
-![功能按钮编号标注](./docs/images/panel-annotated.png)
+![功能按钮编号标注](https://i.ibb.co/nx3vVP8/panel-annotated.png)
 
 1. **扫描整门课程**：读取课程目录，扫描所有章节中的文档。
 2. **复制全部链接**：把当前列表中的文档名称和 WPS 地址复制到剪贴板。
@@ -65,7 +65,7 @@ git clone https://github.com/fengmas/chaoxing-wps-documents.git
 
 ## 工作流程
 
-![脚本工作流程图](./docs/images/workflow.png)
+![脚本工作流程图](https://i.ibb.co/1tJBCLxk/workflow.png)
 
 脚本首先在学习页面及其同源 iframe 中查找文档候选：
 
