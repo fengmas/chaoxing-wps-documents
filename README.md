@@ -10,6 +10,21 @@
 
 ![学习通 WPS 在线文档助手运行效果](./docs/images/panel-overview.png)
 
+## GitHub 地址
+
+| 用途 | 地址 |
+| --- | --- |
+| 仓库主页 | [https://github.com/fengmas/chaoxing-wps-documents](https://github.com/fengmas/chaoxing-wps-documents) |
+| 脚本页面 | [https://github.com/fengmas/chaoxing-wps-documents/blob/main/chaoxing-wps-documents.user.js](https://github.com/fengmas/chaoxing-wps-documents/blob/main/chaoxing-wps-documents.user.js) |
+| 直接安装 / Raw | [https://raw.githubusercontent.com/fengmas/chaoxing-wps-documents/main/chaoxing-wps-documents.user.js](https://raw.githubusercontent.com/fengmas/chaoxing-wps-documents/main/chaoxing-wps-documents.user.js) |
+| 问题反馈 | [https://github.com/fengmas/chaoxing-wps-documents/issues](https://github.com/fengmas/chaoxing-wps-documents/issues) |
+
+克隆仓库：
+
+```bash
+git clone https://github.com/fengmas/chaoxing-wps-documents.git
+```
+
 ## 为什么需要这个脚本
 
 学习通课程页面中的文档可能以图片预览、PDF 阅读器或 WPS 在线文档三种形式出现。图片预览只能翻页查看，下载按钮也不一定始终显示；真正可编辑、可完整查看的版本通常需要通过“其他方式打开”进入 WPS。
